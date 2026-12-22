@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GROVE_GITHUB_LIVE_ENABLED: "false"
+      GROVE_GITHUB_CLIENT_ID: ""
+      GROVE_GITHUB_APP_SLUG: ""
+      GROVE_GITHUB_APP_ID: ""
+      GROVE_GITHUB_ALLOWED_REPOSITORY: ""
+      GIT_TERMINAL_PROMPT: "0"
+    steps:
+      - name: Check out the target commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Verify checked-out SHA
+        shell: bash
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Install locked dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: TypeScript type check
+        run: npm run typecheck
+      - name: Mock and local Git tests
+        env:
+          NODE_OPTIONS: --import=./tests/ci-network-guard.mjs
+        run: npm test
+      - name: Production build
+        run: npm run build

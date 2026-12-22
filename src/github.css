@@ -1,0 +1,946 @@
+.source-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #d7e3d2;
+  border-radius: 4px;
+  background: #f1f6ec;
+  color: #57764a;
+  font-size: 11px;
+  font-weight: 550;
+  letter-spacing: 0.02em;
+  padding: 4px 7px;
+  white-space: nowrap;
+}
+.source-label.mock {
+  background: #f0edf7;
+  border-color: #e0d8ed;
+  color: #7b658d;
+}
+.source-label.live {
+  background: #eaf3ed;
+  color: #3c7250;
+}
+.source-label.unconnected {
+  background: #f2f4ef;
+  color: #697864;
+}
+.github-data-state {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 8px;
+  color: #74826b;
+  font-size: 11px;
+  line-height: 1.7;
+  padding: 9px 0;
+  min-height: 30px;
+}
+.github-data-state > button,
+.github-fetch-error > button {
+  font-size: 11px;
+  border: 1px solid #d7e1ce;
+  border-radius: 4px;
+  background: #fff;
+  padding: 3px 7px;
+  color: #5b784c;
+}
+.github-data-state > .source-label {
+  font-size: 10px;
+  padding: 2px 5px;
+}
+.github-fetch-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  width: 100%;
+  font-size: 12px;
+  color: #96684f;
+  background: #fbf5e9;
+  border: 1px solid #eee1c8;
+  border-radius: 5px;
+  padding: 9px;
+  line-height: 1.8;
+}
+.github-fetch-error > span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.github-fetch-error > button {
+  flex-shrink: 0;
+}
+.github-more {
+  margin: 12px auto;
+  display: flex;
+  font-size: 12px;
+}
+.github-connect-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 55px;
+  align-items: center;
+  max-width: 1050px;
+  margin: 45px auto 80px;
+}
+.github-connect-story h1 {
+  font-size: 35px;
+  line-height: 1.8;
+  letter-spacing: 0.035em;
+  font-weight: 550;
+  color: #244838;
+  margin: 12px 0 20px;
+}
+.github-connect-story > p {
+  font-size: 16px;
+  line-height: 2.1;
+  color: #73836e;
+}
+.github-connect-illustration {
+  display: flex;
+  align-items: center;
+  max-width: 310px;
+  gap: 15px;
+  margin: 45px 0;
+  color: #5c8268;
+}
+.github-connect-illustration > span {
+  height: 2px;
+  width: 42px;
+  background: #a9beb0;
+}
+.github-connect-illustration > svg {
+  padding: 13px;
+  box-sizing: content-box;
+  border: 1px solid #d6e2d5;
+  border-radius: 15px;
+  background: #eaf1e8;
+}
+.github-quiet-promise {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  color: #78916e;
+}
+.github-connect-card {
+  background: #fff;
+  border: 1px solid #dfe7da;
+  border-radius: 12px;
+  padding: 31px;
+  min-width: 0;
+}
+.github-connect-card h2 {
+  font-size: 21px;
+  font-weight: 550;
+  color: #42643c;
+  line-height: 1.8;
+  margin-bottom: 17px;
+}
+.github-connect-card > p {
+  font-size: 14px;
+  line-height: 2;
+  color: #728469;
+  margin: 14px 0 20px;
+}
+.github-connect-card .primary-button {
+  font-size: 14px;
+  min-height: 44px;
+  text-decoration: none;
+}
+.github-connect-card .outline-button {
+  font-size: 13px;
+  min-height: 42px;
+}
+.github-connect-card > p.micro-note {
+  font-size: 12px;
+  margin-bottom: 0;
+}
+.github-connect-card .repo-error {
+  font-size: 13px;
+}
+.github-scenario {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 12px;
+  color: #728467;
+  margin: 20px 0;
+}
+.github-scenario select {
+  appearance: none;
+  border: 1px solid #dbe5d3;
+  background: #f7faf3;
+  border-radius: 5px;
+  font-size: 14px;
+  padding: 10px;
+  color: #4f6b43;
+}
+.device-code {
+  font:
+    600 31px/1.8 Consolas,
+    monospace;
+  text-align: center;
+  letter-spacing: 0.15em;
+  color: #4c6d3f;
+  background: #f1f6e9;
+  border: 1px dashed #b6c9a7;
+  border-radius: 7px;
+  margin-top: 20px;
+  padding: 17px 8px;
+}
+.github-workspace .breadcrumbs {
+  min-width: 0;
+}
+.github-workspace .breadcrumbs > strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 350px;
+}
+.github-picker {
+  max-width: 950px;
+  margin: 15px auto 50px;
+}
+.github-picker h1 {
+  font-size: 26px;
+}
+.github-picker h2 {
+  font-size: 15px;
+  font-weight: 550;
+  color: #54714b;
+  margin-bottom: 10px;
+}
+.github-installations {
+  margin: 28px 0;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #dfe7d8;
+}
+.github-installations > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 8px 0 0;
+  padding: 12px 17px;
+  background: #fff;
+  border: 1px solid #dfe7d8;
+  border-radius: 7px;
+  color: #667f5b;
+  font-size: 14px;
+}
+.github-installations > button.active {
+  background: #eaf2e3;
+  border-color: #b9cfa9;
+  color: #486739;
+}
+.github-repo-card {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid #dce6d3;
+  background: #fff;
+  border-radius: 9px;
+  margin-top: 13px;
+  text-align: left;
+  color: #7a9868;
+}
+.github-repo-card:hover {
+  background: #f3f8ed;
+  border-color: #c3d5b7;
+}
+.github-repo-card > span {
+  flex: 1;
+  min-width: 0;
+}
+.github-repo-card strong {
+  font-size: 17px;
+  font-weight: 550;
+  color: #43663d;
+  display: block;
+  overflow-wrap: anywhere;
+}
+.github-repo-card small {
+  font-size: 11px;
+  color: #7e9471;
+  display: block;
+  margin-top: 8px;
+}
+.github-repo-card p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #718867;
+  margin-top: 13px;
+}
+.github-empty-copy {
+  font-size: 14px;
+  line-height: 2;
+  color: #7b8d70;
+  padding: 25px 20px;
+}
+.github-empty-copy > a {
+  display: block;
+  margin-top: 15px;
+  color: #4e7640;
+}
+.github-workspace .nav-count:empty {
+  display: none;
+}
+.github-workspace .sidebar > .github-data-state {
+  font-size: 10px;
+  padding: 10px;
+}
+.github-workspace .sidebar .github-fetch-error {
+  display: block;
+  font-size: 10px;
+  padding: 6px;
+}
+.github-workspace .sidebar .github-fetch-error > button {
+  margin-top: 7px;
+}
+.github-workspace .sidebar-bottom {
+  padding-top: 12px;
+}
+.github-disconnect {
+  color: #8b705c;
+  margin-bottom: 8px;
+}
+.github-repo-context {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-wrap: wrap;
+  padding: 0 0 17px;
+  border-bottom: 1px solid #e0e7db;
+  font-size: 12px;
+  color: #728669;
+  margin-bottom: 17px;
+}
+.github-repo-context > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.github-repo-context > span:first-child {
+  font-weight: 550;
+  color: #446a41;
+}
+.github-repo-context > button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+  color: #6a845d;
+  font-size: 11px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  border: 1px solid #dde7d4;
+}
+.github-repo-context > button.active {
+  background: #e9f2df;
+  border-color: #c7d9b7;
+  color: #557a43;
+}
+.github-search-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.github-search-row > .density-button {
+  margin: 0;
+  white-space: nowrap;
+}
+.github-search-row .local-search-field {
+  min-width: 0;
+}
+.github-search-row .local-search-field > input {
+  font-size: 13px;
+}
+.github-search-row .local-search-field > kbd {
+  white-space: nowrap;
+}
+.github-fetch-note {
+  font-size: 11px;
+  letter-spacing: 0.01em;
+  color: #7b8f6f;
+  margin-bottom: 12px;
+}
+.github-main-content {
+  min-width: 0;
+}
+.github-workspace .history-panel,
+.github-workspace .detail-panel,
+.github-workspace .list-panel {
+  height: calc(100dvh - 405px);
+  min-height: 430px;
+}
+.github-workspace .history-panel {
+  min-height: 430px;
+}
+.github-workspace .github-details {
+  height: calc(100dvh - 367px);
+  min-height: 450px;
+}
+.github-workspace .pr-list .pr-row {
+  gap: 12px;
+  padding: 19px 17px;
+}
+.github-workspace .pr-row > svg:last-child {
+  margin-top: 25px;
+  color: #94a587;
+}
+.github-workspace .pr-row-content > strong {
+  font-size: 14px;
+  color: #526f47;
+}
+.github-workspace .pr-row-meta {
+  font-size: 11px;
+}
+.github-workspace .pr-row-kicker {
+  color: #788d69;
+}
+.github-workspace .pr-row-meta .row-branch {
+  font-size: 10px;
+}
+.github-workspace .list-panel > .github-data-state {
+  padding: 10px 18px;
+  border-bottom: 1px solid #e8eee2;
+}
+.github-workspace .list-panel > .github-more {
+  flex-shrink: 0;
+}
+.github-workspace .run-row {
+  gap: 12px;
+  padding: 22px 18px;
+}
+.github-workspace .run-row > svg:first-child {
+  margin-top: 8px;
+  color: #7f9c6d;
+}
+.github-workspace .run-content > strong {
+  font-size: 14px;
+  color: #57754b;
+}
+.github-workspace .run-branch {
+  font-size: 11px;
+  color: #7b936e;
+}
+.github-workspace .run-kicker {
+  font-size: 12px;
+  color: #6b8c5b;
+}
+.github-workspace .run-end > small {
+  font-size: 10px;
+  color: #819572;
+}
+.github-run-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  white-space: nowrap;
+  padding: 2px 0;
+  color: #7c8974;
+}
+.github-run-badge.success {
+  color: #5e8148;
+}
+.github-run-badge.failure {
+  color: #ad6254;
+}
+.github-run-badge.running {
+  color: #ae8b3b;
+}
+.github-run-badge.neutral {
+  color: #7c8974;
+}
+.github-awaiting {
+  min-height: 430px;
+  border: 1px solid #dfe7d7;
+  border-radius: 9px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  gap: 17px;
+  color: #8ca27a;
+}
+.github-awaiting p {
+  font-size: 14px;
+  line-height: 2;
+  text-align: center;
+  max-width: 350px;
+}
+.github-sha-filter {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 17px 12px;
+  font-size: 12px;
+  color: #73886a;
+  flex-wrap: wrap;
+}
+.github-sha-filter .text-button {
+  padding: 0;
+  margin-left: auto;
+}
+.github-body-text {
+  font-size: 15px;
+  line-height: 1.95;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #596e55;
+}
+.github-details .detail-kicker {
+  font-size: 12px;
+  color: #718465;
+}
+.github-details .detail-scroll > h2 {
+  color: #3e5e34;
+  overflow-wrap: anywhere;
+}
+.github-details .detail-section > h3 {
+  font-size: 12px;
+  color: #6f895e;
+}
+.github-details .author-line strong {
+  font-size: 12px;
+  color: #6b825c;
+}
+.github-details .author-line > div > span {
+  font-size: 11px;
+  color: #849775;
+}
+.github-details .related-card strong {
+  font-size: 12px;
+  color: #5e804c;
+  white-space: normal;
+  line-height: 1.7;
+}
+.github-details .related-card small {
+  font-size: 11px;
+  color: #7c956b;
+}
+.github-details .text-button {
+  font-size: 12px;
+  line-height: 1.8;
+}
+.github-details .file-row > span {
+  font-size: 11px;
+}
+.github-details .connection {
+  font-size: 12px;
+  color: #7c956b;
+}
+.github-details .pr-change-summary {
+  font-size: 12px;
+}
+.github-details .micro-note {
+  font-size: 11px;
+  color: #7e936f;
+}
+.github-details .related-card {
+  align-items: center;
+  gap: 8px;
+}
+.github-details .pr-evidence-action {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  align-items: center;
+  margin: 10px 0 14px;
+}
+.github-details .pr-evidence-action .outline-button {
+  flex: 0 0 auto;
+  max-width: 100%;
+}
+.github-details .pr-evidence-action .outline-button[aria-disabled="true"] {
+  opacity: .55;
+  cursor: default;
+}
+.github-details .pr-evidence-action .micro-note {
+  flex: 1 1 130px;
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.github-detail-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid #e0e9d8;
+  padding-top: 19px;
+}
+.github-detail-tabs > button {
+  font-size: 11px;
+  padding: 9px 6px;
+  white-space: nowrap;
+  color: #7b916d;
+  border-bottom: 2px solid transparent;
+}
+.github-detail-tabs > button.active {
+  color: #4e733f;
+  border-bottom-color: #779a60;
+}
+.github-comment {
+  padding: 14px 0;
+  border-bottom: 1px solid #e8eee0;
+}
+.github-comment > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 7px;
+  align-items: flex-start;
+  font-size: 12px;
+  color: #6b875a;
+}
+.github-comment strong {
+  font-weight: 550;
+}
+.github-comment > div:first-child > span {
+  font-size: 10px;
+  color: #849974;
+}
+.github-comment > small {
+  display: block;
+  font-size: 10px;
+  color: #859876;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+.github-comment .github-body-text {
+  font-size: 14px;
+  margin-top: 9px;
+}
+.github-review-summary {
+  display: flex;
+  gap: 20px;
+  color: #768f65;
+  font-size: 12px;
+  margin-top: 10px;
+}
+.github-review-summary strong {
+  font-size: 22px;
+  font-weight: 500;
+  color: #4f743d;
+  margin-left: 6px;
+}
+.github-job {
+  border: 1px solid #e0e9d6;
+  border-radius: 6px;
+  margin: 9px 0;
+  overflow: hidden;
+}
+.github-job > button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 12px 9px;
+  text-align: left;
+}
+.github-job > button > strong {
+  flex: 1;
+  font-size: 12px;
+  font-weight: 550;
+  color: #5b7e49;
+  overflow-wrap: anywhere;
+}
+.github-job > button > svg {
+  color: #8da77c;
+}
+.github-job.selected > button > svg {
+  transform: rotate(90deg);
+}
+.github-job.selected > button {
+  background: #f1f6e9;
+}
+.github-job-steps {
+  padding: 0 10px 11px;
+  background: #fafcf6;
+}
+.github-job-steps > div {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #738b62;
+  padding: 9px 0;
+  border-top: 1px solid #e5eddc;
+}
+.github-log {
+  font-size: 11px;
+  max-height: 420px;
+  overflow: auto;
+  color: #d4e2ca;
+}
+.github-workspace .page-heading > div {
+  min-width: 0;
+}
+.github-workspace .page-heading p {
+  line-height: 1.8;
+}
+.github-workspace .page-footer > span:last-child {
+  font-size: 8px;
+}
+@media (max-width: 1280px) {
+  .github-connect-layout {
+    gap: 30px;
+  }
+  .github-connect-story h1 {
+    font-size: 30px;
+  }
+  .github-connect-card {
+    padding: 24px;
+  }
+  .github-connect-story > p {
+    font-size: 15px;
+  }
+  .github-workspace .breadcrumbs > strong {
+    max-width: 240px;
+  }
+  .github-fetch-note {
+    font-size: 10px;
+  }
+  .github-repo-context {
+    gap: 13px;
+  }
+  .github-repo-context > button {
+    margin-left: 0;
+  }
+  .github-details .detail-scroll {
+    padding: 17px;
+  }
+  .github-workspace .run-content > strong,
+  .github-workspace .pr-row-content > strong {
+    font-size: 13px;
+  }
+  .github-details .related-card > .github-run-badge {
+    display: none;
+  }
+}
+@media (max-width: 1080px) {
+  .github-connect-layout {
+    grid-template-columns: 1fr;
+    gap: 27px;
+    margin-top: 15px;
+    max-width: 550px;
+  }
+  .github-connect-story h1 {
+    font-size: 28px;
+  }
+  .github-connect-illustration {
+    display: none;
+  }
+  .github-connect-story > p {
+    font-size: 14px;
+  }
+  .github-quiet-promise {
+    display: none;
+  }
+  .github-connect-story h1 {
+    margin-bottom: 10px;
+  }
+  .github-workspace .breadcrumbs > span:first-of-type {
+    display: none;
+  }
+  .github-workspace .breadcrumbs > strong {
+    max-width: 260px;
+  }
+  .github-workspace .topbar-right {
+    gap: 8px;
+  }
+  .github-fetch-note {
+    display: none;
+  }
+  .github-workspace .run-end > small {
+    display: none;
+  }
+  .github-run-badge {
+    font-size: 10px;
+  }
+  .github-details .github-detail-tabs > button {
+    font-size: 10px;
+    padding: 9px 4px;
+  }
+}
+@media (max-width: 850px) {
+  .github-workspace .github-details {
+    height: auto;
+    min-height: 0;
+  }
+  .github-workspace .topbar-right > .outline-button > span {
+    display: none;
+  }
+  .github-workspace .topbar-right > .outline-button {
+    width: 34px;
+    height: 34px;
+    padding: 8px;
+  }
+  .github-workspace .source-label {
+    font-size: 10px;
+  }
+  .github-workspace .breadcrumbs > strong {
+    max-width: 205px;
+  }
+  .github-details .detail-scroll {
+    padding: 22px;
+  }
+  .github-workspace .github-connect-layout {
+    margin-top: 0;
+  }
+  .github-picker h1 {
+    font-size: 23px;
+  }
+}
+@media (max-width: 650px) {
+  .github-workspace .topbar {
+    gap: 8px;
+  }
+  .github-workspace .breadcrumbs {
+    gap: 8px;
+  }
+  .github-workspace .breadcrumbs > strong {
+    max-width: 150px;
+    font-size: 11px;
+  }
+  .github-workspace .topbar-right {
+    gap: 7px;
+  }
+  .github-workspace .topbar-right > .source-label {
+    font-size: 9px;
+    padding: 4px 5px;
+  }
+  .github-connect-layout {
+    margin: 0 auto 35px;
+    gap: 23px;
+  }
+  .github-connect-story h1 {
+    font-size: 27px;
+    line-height: 1.65;
+  }
+  .github-connect-story > p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+  .github-connect-card {
+    padding: 22px 20px;
+  }
+  .github-connect-card h2 {
+    font-size: 19px;
+  }
+  .github-connect-card > p {
+    font-size: 14px;
+  }
+  .github-connect-card .primary-button {
+    font-size: 13px;
+  }
+  .github-picker h1 {
+    font-size: 21px;
+    line-height: 1.8;
+  }
+  .github-picker .page-heading {
+    flex-wrap: wrap;
+  }
+  .github-picker .page-heading p {
+    font-size: 12px;
+  }
+  .github-repo-card {
+    padding: 18px;
+    gap: 12px;
+  }
+  .github-repo-card strong {
+    font-size: 15px;
+  }
+  .github-repo-context {
+    gap: 11px;
+    font-size: 11px;
+    padding-bottom: 13px;
+    margin-bottom: 13px;
+  }
+  .github-repo-context > span:first-child {
+    overflow-wrap: anywhere;
+  }
+  .github-repo-context > button {
+    font-size: 10px;
+  }
+  .github-search-row {
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .github-search-row .local-search-field > input {
+    font-size: 12px;
+  }
+  .github-search-row .local-search-field > kbd {
+    display: none;
+  }
+  .github-search-row .density-button {
+    padding: 5px;
+  }
+  .github-workspace .content-tabs {
+    gap: 18px;
+  }
+  .github-workspace .content-tabs > button {
+    font-size: 12px;
+  }
+  .github-workspace .history-panel,
+  .github-workspace .list-panel {
+    min-height: 420px;
+    height: calc(100dvh - 388px);
+  }
+  .github-workspace .github-details {
+    min-height: 0;
+  }
+  .github-workspace .run-content > strong,
+  .github-workspace .pr-row-content > strong {
+    font-size: 13px;
+  }
+  .github-workspace .run-row {
+    padding: 20px 12px;
+    gap: 8px;
+  }
+  .github-workspace .run-end {
+    max-width: 70px;
+  }
+  .github-workspace .run-end .github-run-badge {
+    font-size: 9px;
+  }
+  .github-workspace .run-branch {
+    font-size: 10px;
+  }
+  .github-workspace .pr-row-meta {
+    font-size: 10px;
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+  .github-main-content > .github-data-state {
+    font-size: 10px;
+  }
+  .github-workspace .page-heading {
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .github-workspace .page-heading > .outline-button {
+    white-space: nowrap;
+    font-size: 11px;
+    padding: 8px;
+  }
+  .github-workspace .page-heading p {
+    font-size: 12px;
+  }
+  .github-details .github-body-text {
+    font-size: 15px;
+  }
+  .github-details .github-comment .github-body-text {
+    font-size: 14px;
+  }
+  .device-code {
+    font-size: 26px;
+  }
+  .github-empty-copy {
+    font-size: 13px;
+  }
+}
